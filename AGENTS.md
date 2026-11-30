@@ -1,0 +1,10 @@
+# Codex project instructions
+
+Vyapar Mitra is a voice-first business workspace, not a decorative dashboard. Read README.md and tests before making changes. Preserve working flows and test financial invariants. Do not overwrite the repository with a generated template.
+
+- Use a modular monolith and explicit validated business services. Treat transcript and model output as untrusted. No arbitrary LLM SQL, direct record changes, or invented financial facts.
+- Use integer paise or Decimal for authoritative monetary amounts, atomic commits, idempotency keys, append-only financial journal and explicit user confirmation. Preserve unknown cost as unknown. Add tests for any accounting change.
+- Never add secrets to frontend code, logs, Git or examples. Use .env.example with placeholders. Never upload real financial/customer data for testing.
+- Design with restrained green/neutral palette, readable typography, mobile-first accessible controls, actual data, clear error/empty states, and no fake buttons. Avoid gradients, giant headings and gratuitous cards. Keep the manual fallback.
+- All code must work against the actual backend and persistent database. Run `python -m pytest -q` and `node --check static/app.js`. Report actual test output; don't claim live provider success unless verified. Do not claim production readiness or hackathon compliance without evidence.
+- Next tasks in order: (1) run local app on actual Chrome/Edge and verify mobile interactions and Wispr dictation; (2) configure Sarvam/Gemini keys and verify live speech, multilingual extraction, spoken review and corrections; (3) implement authenticated sessions, tenant isolation and RBAC with security tests before any public deployment; (4) add real invoices/POS, reversal flows, export pagination, and backup/restore; (5) migrate to React/TypeScript and PostgreSQL with accounting regression tests; (6) run a consent-based real-shop pilot and verify legal/tax requirements. Prioritize the actual Round 2 requirements if they differ.

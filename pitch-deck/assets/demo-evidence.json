@@ -1,0 +1,21 @@
+{
+  "day": "2026-11-30",
+  "before": {
+    "sales": 275300,
+    "ramesh": 30000,
+    "biscuit": 38,
+    "cash": 1432400
+  },
+  "after": {
+    "sales": 285300,
+    "ramesh": 40000,
+    "biscuit": 33,
+    "cash": 1432400
+  },
+  "forecast": {
+    "balance": 2141900,
+    "expected": 73000,
+    "due": 2518000,
+    "net": -303100
+  }
+}
